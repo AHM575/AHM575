@@ -1,104 +1,109 @@
-# Hi, I'm Ahmed Ibrahim Adel 
+<div align="center">
+
+# Ahmed Ibrahim Adel
 
 ### Junior Software Engineer | Full-Stack & Application Development
 
- Software Engineering Student at Zewail City (UST-ZC'28)
+Software Engineering Student @ Zewail City (UST-ZC'28)
 
-I'm a Software Engineering student specializing in Application Development, passionate about building practical software solutions and exploring modern technologies.
+Building practical applications, solving problems, and exploring modern technologies.
 
-I enjoy developing web applications, solving problems, and continuously improving my software engineering skills.
+<br/>
+
+<a href="https://www.linkedin.com/in/ahmed-ibrahim-829a22366/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:ahmed.iadel099@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-##  Technical Skills
+##  About Me
 
-**Programming Languages**
-- C++
-- C#
-- Python
-- Java
-- JavaScript
-- SQL
+-  Software Engineering Student specializing in Application Development.
+-  Interested in Full-Stack and Mobile Application Development.
+-  Passionate about building real-world software solutions.
+-  Continuously improving my problem-solving and programming skills.
+-  Currently seeking Software Engineering Internship opportunities.
 
-**Frontend Development**
-- HTML5
-- CSS3
-- JavaScript
-- React.js
-- Tailwind CSS
+---
 
-**Backend Development**
-- Python
-- Flask
-- REST APIs
+##  Tech Stack
 
-**Databases**
-- SQL Server
-- SQLAlchemy
+### Programming Languages
 
-**Software Engineering**
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
-- MVC Architecture
-- RESTful API Design
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,cs,python,java,js,sql"/>
+</p>
 
-**Tools & Technologies**
-- Git & GitHub
-- Visual Studio
-- VS Code
-- Figma
-- Vite
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite"/>
+</p>
+
+### Backend & Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=flask,mysql,sqlite"/>
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma"/>
+</p>
 
 ---
 
 ##  Featured Projects
 
-### 1. Medi Book – Healthcare Appointment Management System
-Healthcare appointment management system with secure authentication and database integration.
-
-**Technologies:** Python, Flask, SQLAlchemy, MVC.
-
-### 2. Mwasla – Smart Transportation Application
-Transportation application with database integration and user management.
-
-**Technologies:** C#, HTML, CSS, SQL.
-
-### 3. Mobile Store Management System
-Desktop application for managing inventory, sales, and customer records.
-
-**Technologies:** Python.
-
-### 4. Yalla Pay – UI/UX Mobile Application
-Fintech mobile application prototype focusing on user experience and interface design.
-
-**Technologies:** Figma, UI/UX Design.
-
-### 5. Traffic Management System
-A C++ project implementing different data structures for efficient data processing.
-
-**Technologies:** C++, Data Structures.
-
-### 6. Workout Web Application
-Interactive web application developed with a modern frontend development stack.
-
-**Technologies:** React.js, JavaScript, Tailwind CSS, Vite.
+| Project | Description | Technologies |
+|---|---|---|
+| Medi Book | Healthcare Appointment Management System | Python, Flask, SQLAlchemy |
+| Mwasla | Smart Transportation Application | C#, HTML, CSS, SQL |
+| Mobile Store | Inventory and Sales Management System | Python |
+| Yalla Pay | Fintech Mobile UI/UX Prototype | Figma |
+| Traffic Management | Traffic Management System | C++ |
+| Workout App | Interactive Workout Web Application | React, JavaScript, Tailwind |
 
 ---
 
 ##  GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AHM575&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AHM575&layout=compact&theme=tokyonight&hide_border=true)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AHM575&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AHM575&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=AHM575&theme=tokyonight&hide_border=true"/>
+
+</div>
 
 ---
 
-## 🤝 Connect With Me
+##  Connect With Me
 
-- LinkedIn: [Ahmed Ibrahim Adel](https://www.linkedin.com/in/ahmed-ibrahim-829a22366/)
-- Email: ahmed.iadel099@gmail.com
-- GitHub: [AHM575](https://github.com/AHM575)
+<div align="center">
+
+ **Email:** ahmed.iadel099@gmail.com
+
+ **LinkedIn:** [Ahmed Ibrahim Adel](https://www.linkedin.com/in/ahmed-ibrahim-829a22366/)
+
+ **GitHub:** [AHM575](https://github.com/AHM575)
+
+</div>
 
 ---
 
- Always learning, building, and improving.
+<div align="center">
+
+###  Always Learning | Always Building | Always Improving
+
+</div>
